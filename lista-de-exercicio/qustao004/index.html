@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contar Letras</title>
+</head>
+<body>
+
+  <h2>Digite seu nome completo:</h2>
+  <input type="text" id="nome">
+  <button onclick="contarLetras()">Contar Letras</button>
+
+  <p id="resultado"></p>
+
+  <script>
+    function contarLetras() {
+      let nome = document.getElementById("nome").value;
+
+      if (nome.trim() === "") {
+        document.getElementById("resultado").innerText = "Digite um nome válido!";
+        return;
+      }
+
+      // Remove espaços e conta as letras
+      let totalLetras = nome.replace(/\s/g, "").length;
+
+      document.getElementById("resultado").innerText = 
+        "Total de letras: " + totalLetras;
+    }
+  </script>
+
+</body>
+</html>

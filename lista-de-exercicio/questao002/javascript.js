@@ -1,0 +1,1 @@
+let numeUsuario = document.querySelector
